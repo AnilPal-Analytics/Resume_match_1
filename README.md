@@ -1,6 +1,3 @@
-# Resume_match_1
-This app will check the resume comparibility for the given job description
-
 # 📄 Resume–Job Description Matching System
 
 An NLP-based application that analyzes how well a resume matches a given job description by calculating a similarity score.
